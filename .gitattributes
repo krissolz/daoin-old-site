@@ -1,0 +1,2 @@
+# Legacy files mix CRLF/LF and some are Windows-1251. Do NOT let git convert line endings or encodings.
+* -text

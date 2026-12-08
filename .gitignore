@@ -1,0 +1,81 @@
+# =====================================================================
+# daoin.com repo. Tracks the MAIN SITE only (see docs/01-obzor-i-klasifikatsiya.md).
+# Everything ignored below stays on disk but is NOT versioned.
+# NOTE: gitignore has no trailing comments - keep comments on their own line.
+# =====================================================================
+
+# --- Runtime data / personal data (GDPR): never commit -----------------
+# visitor-counter file: holds visitor IP addresses + date, rewritten on every visit
+_old-site/alpha_*.rtf
+error_log
+**/error_log
+*.log
+
+# --- Secrets / local config -------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.htpasswd
+**/globals.php
+**/globals.php.*
+
+# --- Backups and editor leftovers -------------------------------------
+*.bak
+*.old
+*.orig
+*~
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Side projects / test uploads / hosting storage (NOT the main site) -
+# photo-gallery side project (deleted 2026-12-08); rule kept so it can never be committed by accident
+_old-site/ps/
+# earlier redesign experiments
+_old-site/new/
+# banner tests
+_old-site/b/
+# compiled Angular app artifacts
+_old-site/bookstore/
+_old-site/chess/
+_old-site/stat/
+_old-site/cgi-bin/
+# 13 FLV videos (~750 MB), not referenced by the site
+_old-site/ld/
+# one large zip (~3.3 GB), not referenced by the site
+_old-site/clips/
+# test files (the /oop test was removed together with its .htaccess rule)
+_old-site/test/
+# documents: only the 3 PDFs linked from index.php, feeding.php, calendar.php are tracked
+_old-site/docs/*
+!_old-site/docs/nastavlenie.pdf
+!_old-site/docs/e-list.pdf
+!_old-site/docs/chinese-calendar-2020.pdf
+
+# --- Not essential: leftovers and tests in the site root ---------------
+# public phpinfo(), to be deleted from the host
+_old-site/info-987.php
+# empty file
+_old-site/test789.php
+# visitor-counter viewer (shows visitor IPs, no auth) and its redirect page: counter will be redesigned
+_old-site/test.php
+_old-site/admin.html
+# 1-byte-different duplicate of 12-heavenly-points.php, referenced by nothing
+_old-site/12-heavanly-points.php
+# Flash cross-domain policy, Flash is dead
+_old-site/crossdomain.xml
+# Word documents (not web assets)
+*.doc
+
+# --- Local dev environment (see docs/04-*) -----------------------------
+node_modules/
+vendor/
+dist/
+.cache/
+docker/data/
+*.sql.gz
+*.sqlite

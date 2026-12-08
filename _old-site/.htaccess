@@ -1,0 +1,51 @@
+#Redirect example
+#Redirect /алкално-киселинен-баланс http://daoin.com/feeding.php
+#RewriteRule ^алкално-киселинен-баланс$ /feeding.php [NC]
+#Redirect example end
+
+RewriteEngine On
+
+RewriteBase /
+RewriteCond %{HTTP_HOST} !^daoin.com$ [NC]
+RewriteRule ^(.*)$ http://daoin.com/$1 [L,R=301]
+
+Redirect /home.php http://daoin.com
+
+RewriteRule ^алкално-киселинен-баланс$ /feeding.php [NC]
+RewriteRule ^alkalno-kiselinen-balans$ /feeding.php [NC]
+
+RewriteRule ^спяща-медитация$ /sleeping_qigong.php [NC]
+RewriteRule ^spiashta-meditacia$ /sleeping_qigong.php [NC]
+
+RewriteRule ^50-бариери$ /50barriers.php [NC]
+RewriteRule ^50-barieri$ /50barriers.php [NC]
+
+RewriteRule ^100-болести-и-100-лекарства$ /lifestyle.php [NC]
+RewriteRule ^100-bolesti-i-100-lekarstva$ /lifestyle.php [NC]
+
+RewriteRule ^любовна-поезия$ /love_poetry.php [NC]
+RewriteRule ^lubovna-poezia$ /love_poetry.php [NC]
+  
+RewriteRule ^400-думи-за-златния-еликсир$ /400_verse.php [NC]
+RewriteRule ^400-dumi-za-zlatniq-eliksir$ /400_verse.php [NC]
+
+RewriteRule ^praktikuvane-na-meditaciya$ /practicing_meditation.php [NC]
+RewriteRule ^практикуване-на-медитация$ /practicing_meditation.php [NC]
+
+RewriteRule ^12-точки-на-небесните-звезди$ /12-heavenly-points.php [NC]
+RewriteRule ^12-heavenly-star-points$ /12-heavenly-points.php [NC]
+RewriteRule ^12-havanly-points$ /12-heavenly-points.php [NC]
+RewriteRule ^12-heavanly-star-points$ /12-heavenly-points.php [NC]
+
+RewriteRule ^sanbao$ /sanbao.php [NC]
+RewriteRule ^трите-съкровища$ /sanbao.php [NC]
+
+RewriteRule ^daoyin$ /daoyn.php [NC]
+RewriteRule ^даоин$ /daoyin.php [NC]
+
+RewriteRule ^zhang-sanfeng$ /zhang-sanfeng.php [NC]
+RewriteRule ^джан-санфънг$ /zhang-sanfeng.php [NC]
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the “PHP” package.
+# php -- END cPanel-generated handler, do not edit

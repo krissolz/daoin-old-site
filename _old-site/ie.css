@@ -1,0 +1,11 @@
+/* Elements */
+body {
+	scrollbar-arrow-color: #666666; 
+	scrollbar-highlight-color: #ffffff;
+	scrollbar-base-color: #666666;
+	scrollbar-darkshadow-color:#666666; 
+	scrollbar-face-color: #ffffff;
+	scrollbar-track-color: #fafafa;
+	scrollbar-shadow-color: #ffffff;
+	scrollbar-3dlight-color: #666666;
+}
