@@ -1,0 +1,13 @@
+---
+# cPanel "Git Version Control" -> Manage -> Pull or Deploy -> "Deploy HEAD Commit" runs these tasks.
+# The site lives in _old-site/ inside this repo; only its CONTENTS are copied (docs/, CLAUDE.md, .git are not).
+#
+# FIRST RUN = TEST: deploys to a folder OUTSIDE public_html, so the live site is not touched.
+# Check the result in File Manager. When it looks right, change DEPLOYPATH to $HOME/public_html/ and commit.
+#
+# Note: cp only adds/overwrites files. It never deletes anything on the host (old files stay until removed by hand).
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/deploy-test/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -R _old-site/. $DEPLOYPATH
